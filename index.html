@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101322">
+<meta name="description" content="RecoverIQ — AI-powered win-back campaigns for users who sign up but never convert.">
+<title>RecoverIQ | Project Demo</title>
+<style>
+:root{color-scheme:dark;--bg:#101322;--text:#f5f6ff;--muted:#aab0c6;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,rgba(123,105,255,.22),transparent 55%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(1080px,calc(100% - 40px));margin:0 auto;padding:54px 0 44px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#c7c0ff;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:#9b8cff;box-shadow:0 0 16px rgba(155,140,255,.8)}
+h1{margin:17px 0 10px;font-size:clamp(38px,7vw,66px);line-height:1;letter-spacing:-.055em}
+.intro{max-width:720px;margin:0;color:var(--muted);font-size:clamp(16px,2vw,19px);line-height:1.65}
+.video-shell{margin-top:34px;padding:10px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.045);box-shadow:0 24px 80px rgba(0,0,0,.32)}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#080a12}
+iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.below{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:22px}
+.note{color:var(--muted);font-size:13px;line-height:1.6}
+a{color:#d0caff;text-decoration:none;font-size:13px;font-weight:650}
+a:hover{text-decoration:underline}
+footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--line);color:#858ca5;font-size:12px}
+@media(max-width:600px){main{width:min(100% - 24px,1080px);padding-top:36px}.video-shell{padding:6px;border-radius:14px}.video-frame{border-radius:9px}}
+</style>
+</head>
+<body>
+<main>
+<div class="eyebrow"><span class="dot"></span> Independent AI automation project</div>
+<h1>RecoverIQ</h1>
+<p class="intro">AI-powered win-back campaigns for users who sign up but never convert. Watch the walkthrough to see how RecoverIQ analyses customer drop-off and generates tailored recovery campaigns.</p>
+<section class="video-shell" aria-label="RecoverIQ product demonstration">
+<div class="video-frame">
+<iframe src="https://www.loom.com/embed/fc9345ca5512470baaf1690a9111620a" title="RecoverIQ demo video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+</section>
+<div class="below">
+<span class="note">Built by Uloma Apugo · AI-assisted development with Claude Code</span>
+<a href="https://github.com/apugouloma-oss/RecoverIQ" target="_blank" rel="noopener noreferrer">View project README on GitHub ↗</a>
+</div>
+<footer>RecoverIQ is a working prototype. Live AI generation and external campaign integrations are not currently configured.</footer>
+</main>
+</body>
+</html>
